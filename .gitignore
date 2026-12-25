@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Vector Database & Cached Data
+vectorstore/*
+!vectorstore/.gitkeep
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.csv
+data/processed/*.json
+data/processed/*.npy
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
